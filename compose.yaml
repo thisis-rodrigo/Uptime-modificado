@@ -1,0 +1,13 @@
+services:
+  uptime-kuma:
+    image: uptime-kuma-custom:distribuicao
+    container_name: uptime-kuma-custom
+    restart: unless-stopped
+    ports:
+      - "3022:3001"
+    volumes:
+      - kuma_distribuicao_data:/app/data
+      - ./frontend:/app/dist:ro
+
+volumes:
+  kuma_distribuicao_data:
