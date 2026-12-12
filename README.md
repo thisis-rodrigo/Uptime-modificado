@@ -1,5 +1,9 @@
 # Uptime Kuma modificado
 
+**[Baixar pacote completo para Windows e Linux](https://github.com/thisis-rodrigo/Uptime-modificado/releases/download/v2.5.13-custom.1/Uptime-Kuma-v2.5.13-custom.1.zip)** — Extraia o ZIP antes de instalar. Os arquivos automáticos de código-fonte do GitHub não incluem a imagem Docker.
+
+Projeto independente baseado no [Uptime Kuma](https://github.com/louislam/uptime-kuma), criado por [Louis Lam](https://github.com/louislam) com a contribuição de [toda a comunidade](https://github.com/louislam/uptime-kuma/graphs/contributors).
+
 Distribuição independente baseada no **Uptime Kuma 2.5.13**, com relatórios de desempenho, diagnóstico de rota e exportação de perda de pacotes ICMP. O objetivo é ajudar equipes de TI a investigar quedas e lentidão usando o histórico de cada monitor.
 
 **Plataforma** Linux AMD64 · **Implantação** Docker Compose · **Acesso local** [http://localhost:3022](http://localhost:3022)
@@ -30,7 +34,6 @@ Use o **pacote completo**. O repositório com o README isolado não basta para i
 | `frontend/` | Interface completa, incluindo `index.html`, `assets/`, ícones e arquivos pré-comprimidos. |
 | `install.sh` e `install.ps1` | Carregam a imagem e iniciam o Compose. |
 | `SHA256SUMS` | Manifesto de integridade dos arquivos distribuídos. |
-| `README.txt` | Instruções rápidas originais. |
 
 ### Pré-requisitos
 
