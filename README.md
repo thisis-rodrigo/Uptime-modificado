@@ -1,6 +1,6 @@
 # Uptime Kuma modificado
 
-**[Baixar pacote completo para Windows e Linux](https://github.com/thisis-rodrigo/Uptime-modificado/releases/download/v2.5.13-custom.1/Uptime-Kuma-v2.5.13-custom.1.zip)** — Extraia o ZIP antes de instalar. Os arquivos automáticos de código-fonte do GitHub não incluem a imagem Docker.
+> **Download pendente:** o pacote de instalação desta versão ainda não está disponível publicamente. Acompanhe a [página de versões](https://github.com/thisis-rodrigo/Uptime-modificado/releases). Os ZIPs automáticos de código-fonte do GitHub não incluem a imagem Docker.
 
 Projeto independente baseado no [Uptime Kuma](https://github.com/louislam/uptime-kuma), criado por [Louis Lam](https://github.com/louislam) com a contribuição de [toda a comunidade](https://github.com/louislam/uptime-kuma/graphs/contributors).
 
@@ -25,7 +25,7 @@ Os limites de consulta não garantem que existam dados por todo o período. O hi
 
 ## Instalação
 
-Use o **pacote completo**. O repositório com o README isolado não basta para iniciar o serviço. A distribuição contém uma imagem Docker pronta e uma interface compilada. Não há etapa de compilação local.
+As instruções abaixo dependem do **pacote completo**. Quando ele estiver disponível na [página de versões](https://github.com/thisis-rodrigo/Uptime-modificado/releases), baixe o ZIP anexado à versão e extraia-o antes de continuar. Não use o botão **Code → Download ZIP**: os arquivos deste repositório não incluem a imagem Docker personalizada. O pacote completo inclui a imagem Docker e a interface compilada, sem necessidade de compilação local.
 
 | Arquivo ou pasta | Finalidade |
 | --- | --- |
